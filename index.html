@@ -1,97 +1,72 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
-    <link rel="stylesheet" href="style.css" />
-    <title>AHME</title>
-  </head>
-  <body id="wrap-body">
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Marché Artisanal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
     <header>
-      <a href="#" class="logo">AHMED</a>
-      <nav class="navigation">
-        <a href="#services">Services</a>
-        <a href="#project">Projet</a>
-        <a href="#contact">Contact</a>
-      </nav>
+        <div class="container">
+            <h1 class="logo">Le Marché Artisanal</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">Accueil</a></li>
+                    <li><a href="#">Produits</a></li>
+                    <li><a href="#">Vendeurs</a></li>
+                    <li><a href="#">Mon Compte</a></li>
+                    <li><a href="#">Panier</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
-    <section class="main">
-      <div>
-        <h2>
-          Bonjour, Je m'appelle ahmed<br />
-          <span> Créateur de Site</span>
-        </h2>
-        <h3>Je suis un débutant qui peut créer un site Web avec HTML,CSS</h3>
-        <a href="#projects" class="main-btn">View my work</a>
-        <div class="social-icon">
-          <a href="#"><i class="fa-brands fa-facebook"></i></a>
-          <a href="#"><i class="fa-brands fa-tiktok"></i></a>
-          <a href="#"><i class="fa-brands fa-instagram"></i></a>
-          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h2>Découvrez des créations uniques</h2>
+                <p>Soutenez les artisans et trouvez des produits faits main avec amour.</p>
+            </div>
+        </section>
+
+        <section class="featured-products">
+            <div class="container">
+                <h2>Nos produits vedettes</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/300x300.png?text=Produit+1" alt="Produit 1">
+                        <h3>Joli Collier Fait Main</h3>
+                        <p class="seller">par ArtisteCréatif</p>
+                        <p class="price">45,00 €</p>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/300x300.png?text=Produit+2" alt="Produit 2">
+                        <h3>Sac en Cuir Artisanal</h3>
+                        <p class="seller">par CuirEtPassion</p>
+                        <p class="price">89,99 €</p>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/300x300.png?text=Produit+3" alt="Produit 3">
+                        <h3>Aquarelle Originale</h3>
+                        <p class="seller">par PinceauMagique</p>
+                        <p class="price">120,00 €</p>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://via.placeholder.com/300x300.png?text=Produit+4" alt="Produit 4">
+                        <h3>Boucles d'oreilles</h3>
+                        <p class="seller">par BijouxFantaisie</p>
+                        <p class="price">25,50 €</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Le Marché Artisanal. Tous droits réservés.</p>
         </div>
-      </div>
-    </section>
-    <section class="cards" id="services">
-      <h2 class="title">services</h2>
-      <div class="content">
-        <div class="card">
-          <div class="icon">
-            <i class="fa-solid fa-file-code"></i>
-          </div>
-          <div class="info">
-            <h3>HTML,CSS</h3>
-            <p>Rechercher et ecris différents modéles avec HTML et CSS</p>
-          </div>
-        </div>
-        <div class="card">
-          <div class="icon">
-            <i class="fa fa-laptop"></i>
-          </div>
-          <div class="info">
-            <h3>DEV WEB</h3>
-            <p>
-              J'étudie le développement web parce que j'en suis toujours motive
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="cards contact" id="contact">
-      <h2 class="title">let's work together</h2>
-      <div class="content">
-        <div class="card">
-          <div class="icon">
-            <i class="fa-solid fa-phone"></i>
-          </div>
-          <div class="info">
-            <h3>PHONE</h3>
-            <p>003604438371</p>
-          </div>
-        </div>
-        <div class="card">
-          <div class="icon">
-            <i class="fa fa-envelope"></i>
-          </div>
-          <div class="info">
-            <h3>EMAIL</h3>
-            <p>nmerabrahim@gmail.com</p>
-          </div>
-        </div>
-      </div>
-    </section>
-    <footer class="footer">
-      <p class="FOOTER">copyrights @ <span>AHMED IBRAHIM</span></p>
-      <div class="social-icon">
-        <a href="#"><i class="fa-brands fa-facebook"></i></a>
-        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
-        <a href="#"><i class="fa-brands fa-instagram"></i></a>
-        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
-      </div>
     </footer>
-  </body>
+</body>
 </html>
